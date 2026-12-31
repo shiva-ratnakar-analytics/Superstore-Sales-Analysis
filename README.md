@@ -132,13 +132,8 @@ Overall, the project strengthened practical skills in data analysis, SQL, Python
 
 
 **Tools Used:** Excel | PostgreSQL | Python | Pandas | Power BI
-## Power BI Dashboard Screenshots
 
-### Dashboard Overview
-![Dashboard Overview](Superstore-Dashboard-Overview.png)
 
-### Sales Analysis - Page 2
-![Sales Analysis](Superstore-Sales-Analysis-Page-2.png)
 
 ### Sales Analysis - Page 3
 ![Sales Analysis](Superstore-Sales-Analysis-Page-3.png
