@@ -132,5 +132,3 @@ Overall, the project strengthened practical skills in data analysis, SQL, Python
 
 
 
-### Sales Analysis - Page 3
-![Sales Analysis](Superstore-Sales-Analysis-Page-3.png
