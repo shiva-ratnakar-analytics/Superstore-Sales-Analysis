@@ -131,9 +131,6 @@ The analysis identified important patterns in regional performance, product cate
 Overall, the project strengthened practical skills in data analysis, SQL, Python, visualization, and translating analytical findings into meaningful business recommendations.
 
 
-**Tools Used:** Excel | PostgreSQL | Python | Pandas | Power BI
-
-
 
 ### Sales Analysis - Page 3
 ![Sales Analysis](Superstore-Sales-Analysis-Page-3.png
