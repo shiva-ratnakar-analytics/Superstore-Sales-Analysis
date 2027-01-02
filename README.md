@@ -128,9 +128,36 @@ By using Excel, PostgreSQL, Python, and Power BI, the project covered the comple
 
 The analysis identified important patterns in regional performance, product category profitability, customer segments, and annual sales trends.
 
-
-
 Overall, the project strengthened practical skills in data analysis, SQL, Python, visualization, and translating analytical findings into meaningful business recommendations.
+
+## Power BI Dashboard
+
+### 1. Sales Dashboard Overview
+
+![Sales Dashboard Overview](Superstore-Dashboard-Overview.png)
+
+### 2. Sales Analysis Page 2
+
+![Sales Analysis Page 2](Superstore-Sales-Analysis-Page-2.png)
+
+### 3. Sales Analysis Page 3
+
+![Sales Analysis Page 3](Superstore-Sales-Analysis-Page-3.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
