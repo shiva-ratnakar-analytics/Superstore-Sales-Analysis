@@ -130,7 +130,16 @@ The analysis identified important patterns in regional performance, product cate
 
 Overall, the project strengthened practical skills in data analysis, SQL, Python, visualization, and translating analytical findings into meaningful business recommendations.
 
+## Power BI Dashboard
 
+### Dashboard Overview
+![Dashboard Overview](Screenshots/Superstore-Dashboard-Overview.png)
+
+### Sales Analysis – Product
+![Product Sales Analysis](Screenshots/Superstore-Sales-Analysis-Page-2.png)
+
+### Sales Analysis – Customer
+![Customer Sales Analysis](Screenshots/Superstore-Sales-Analysis-Page-3.png)
 
 
 
